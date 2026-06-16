@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEXPLICA - Bem-vindo</title>
+    <script src="javascript/theme-init.js"></script>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
+</head>
+
+<body class="auth-page">
+
+    <!-- ═══════════════════════════════════════ HEADER -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo">
+                <img src="icons/logo-mexplica.png" alt="MEXPLICA" class="logo-icon">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro.html">Colabore</a></li>
+                <li><a href="#">Comunidade</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="acc-btn acc-purple" id="toggleFontSize">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><text x="1" y="18" font-size="16" fill="#ffffff" font-family="sans-serif" font-weight="900">Aa</text></svg>
+                        AUMENTAR TEXTO
+                    </button>
+                <button id="toggleAccessibility" class="acc-icon-btn acc-icon-blue" title="Tema" aria-label="Alterar tema">
+                    <img src="icons/brilho.png" alt="Tema">
+                </button>
+                <a href="conta.html" class="btn-acessar">Minha conta</a>
+                <div class="avatar-placeholder" id="user-avatar" aria-label="Perfil do usuário">
+                    <img src="icons/idosofoto.png" alt="">
+                </div>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" id="navToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+        <nav id="navMobile" class="nav-links-mobile" aria-label="Menu mobile">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Colabore</a>
+            <a href="#">Comunidade</a>
+            <a href="#">Sobre</a>
+            <a href="conta.html" class="btn-acessar">Minha conta</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="collab-section">
+            <div class="collab-inner">
+
+                <div class="section-header">
+                    <img src="icons/colaboradores.png" alt="" class="section-icon-img" aria-hidden="true">
+                    <h2>O que é e como ser um colaborador?</h2>
+                    <p class="section-subtitle">Entenda o que é ser um colaborador e como você pode se tornar um de nós!</p>
+                </div>
+
+                <div class="legend-bar">
+                    <div class="legend-item">
+                        <img src="icons/member.png" alt="Ícone Membro" class="legend-icon">
+                        <span>Colaboradores <strong>Membro</strong> respondem perguntas e enviam mídias.</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="icons/silver.png" alt="Ícone Prata" class="legend-icon">
+                        <span>Colaboradores <strong>Prata</strong> entram no ranking de colaboradores.</span>
+                    </div>
+                    <div class="legend-item">
+                        <img src="icons/gold.png" alt="Ícone Ouro" class="legend-icon">
+                        <span>Colaboradores <strong>Ouro</strong> recebem chamadas por telefone ou chat com o usuário.</span>
+                    </div>
+                </div>
+
+                <div class="auth-main">
+
+                    <!-- STEP 1 -->
+                    <div class="auth-card" id="step-1">
+                        <a href="index.html" class="back-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                            VOLTAR
+                        </a>
+                        <div class="auth-logo"><img src="icons/logo-mexplica.png" alt="MEXPLICA"></div>
+                        <h1 class="auth-title">Bem-vindo!</h1>
+                        <p class="auth-subtitle">Crie uma conta ou entre para poder fazer parte da comunidade.</p>
+                        <div class="auth-method-toggle">
+                            <button class="method-btn method-active" id="btnEmail">Continuar com email</button>
+                            <button class="method-btn" id="btnPhone">Continuar com número de telefone</button>
+                        </div>
+                        <div class="auth-form">
+                            <input type="text" class="auth-input" id="mainInput" placeholder="Insira seu email" autocomplete="email" aria-label="Email ou telefone">
+                            <span class="input-error" id="inputError"></span>
+                            <button class="auth-continue-btn" id="continueBtn">Continuar</button>
+                            <a href="#" class="auth-help-link">Estou com problemas para continuar</a>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2 -->
+                    <div class="auth-card hidden" id="step-2">
+                        <button class="back-btn" id="backToStep1">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+                            VOLTAR
+                        </button>
+                        <div class="auth-logo"><img src="icons/logo-mexplica.png" alt="MEXPLICA"></div>
+                        <h1 class="auth-title">Novo por aqui? Continue seu cadastro.</h1>
+                        <p class="auth-subtitle">Crie uma conta ou entre para poder fazer parte da comunidade.</p>
+                        <div class="auth-form">
+                            <div class="form-row">
+                                <input type="text" class="auth-input" placeholder="Insira seu nome" id="firstName" autocomplete="given-name">
+                                <input type="text" class="auth-input" placeholder="Insira seu sobrenome" id="lastName" autocomplete="family-name">
+                            </div>
+                            <div class="form-row">
+                                <input type="number" class="auth-input" placeholder="Insira sua idade" id="age" min="1" max="120">
+                                <select class="auth-input auth-select" id="gender">
+                                    <option value="" disabled selected>Selecione seu gênero</option>
+                                    <option value="masculino">Masculino</option>
+                                    <option value="feminino">Feminino</option>
+                                    <option value="nao-binario">Não-binário</option>
+                                    <option value="prefiro-nao-dizer">Prefiro não dizer</option>
+                                </select>
+                            </div>
+                            <input type="password" class="auth-input" placeholder="Crie uma senha forte" id="password" autocomplete="new-password">
+                            <span class="input-error" id="registerError"></span>
+                            <button class="auth-continue-btn" id="registerBtn">Continuar</button>
+                            <a href="#" class="auth-help-link">Estou com problemas para continuar</a>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3 -->
+                    <div class="auth-card hidden" id="step-3">
+                        <div class="auth-logo"><img src="icons/logo-mexplica.png" alt="MEXPLICA"></div>
+                        <h1 class="auth-title">Quer ser um colaborador?</h1>
+                        <p class="auth-subtitle">Responda perguntas, receba verificações e suba de ranking.</p>
+                        <div class="collab-choice">
+                            <button class="collab-btn collab-yes" id="yesCollab">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                                Quero ser um colaborador!
+                            </button>
+                            <button class="collab-btn collab-no" id="noCollab">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                                Não quero ser um colaborador!
+                            </button>
+                        </div>
+                        <a href="#" class="auth-help-link collab-info-link">O que é ser um colaborador?</a>
+                        <a href="#" class="auth-help-link">Estou com problemas para continuar</a>
+                    </div>
+
+                    <!-- STEP 4 -->
+                    <div class="auth-card hidden" id="step-4">
+                        <div class="auth-logo success-logo"><img src="icons/logo-mexplica.png" alt="MEXPLICA"></div>
+                        <h1 class="auth-title">Cadastro concluído!</h1>
+                        <p class="auth-subtitle">Sua conta foi criada com sucesso. Bem-vindo à comunidade MEXPLICA!</p>
+                        <a href="index.html" class="auth-continue-btn" style="margin-top:1.5rem;">Ir para a página inicial</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════════════════════════════════ FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="icons/logo-completa.png" alt="MEXPLICA" class="footer-logo-icon">
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>CONTATO</h4>
+                    <ul>
+                        <li><a href="#">SUPORTE</a></li>
+                        <li><a href="#">POLÍTICA DE PRIVACIDADE</a></li>
+                        <li><a href="#">TERMO DE USO</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DÚVIDAS FREQUENTES</h4>
+                    <ul>
+                        <li><a href="#">CARREIRAS</a></li>
+                        <li><a href="#">TERMOS DE SERVIÇO</a></li>
+                        <li><a href="#">FEEDBACK</a></li>
+                        <li><a href="#">REDE SOCIAL</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ATENDIMENTO</h4>
+                    <ul>
+                        <li><a href="#">APOIO TÉCNICO</a></li>
+                        <li><a href="#">SEGURANÇA</a></li>
+                        <li><a href="#">EVENTOS</a></li>
+                        <li><a href="#">NEWSLETTER</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <span>© MEXPLICA 2026. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>

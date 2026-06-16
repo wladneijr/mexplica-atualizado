@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEXPLICA - Página Inicial</title>
+    <!-- theme-init DEVE ser o PRIMEIRO script: aplica dark mode antes do paint -->
+    <script src="javascript/theme-init.js"></script>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════ HEADER -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo">
+                <img src="icons/logo-mexplica.png" alt="MEXPLICA" class="logo-icon">
+            </a>
+
+            <!-- Links desktop -->
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro.html">Colabore</a></li>
+                <li><a href="#">Comunidade</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- AUMENTAR TEXTO -->
+                 <button class="acc-btn acc-purple" id="toggleFontSize">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><text x="1" y="18" font-size="16" fill="#ffffff" font-family="sans-serif" font-weight="900">Aa</text></svg>
+                        AUMENTAR TEXTO
+                    </button>
+                <!-- Botão de tema -->
+                <button id="toggleAccessibility" class="acc-icon-btn acc-icon-blue" title="Tema" aria-label="Alterar tema">
+                    <img src="icons/brilho.png" alt="Tema">
+                </button>
+
+                <a href="conta.html" class="btn-acessar">Minha conta</a>
+
+                <div class="avatar-placeholder" id="user-avatar" aria-label="Perfil do usuário">
+                    <img src="icons/idosofoto.png" alt="">
+                </div>
+            </div>
+
+            <!-- Hamburger mobile -->
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" id="navToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+
+        <!-- Nav mobile overlay -->
+        <nav id="navMobile" class="nav-links-mobile" aria-label="Menu mobile">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Colabore</a>
+            <a href="#">Comunidade</a>
+            <a href="#">Sobre</a>
+            <a href="conta.html" class="btn-acessar">Minha conta</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ═══════════════════════════════════════ HERO -->
+        <section class="hero-section">
+            <div class="hero-inner">
+
+                <div class="hero-logo">
+                    <img src="icons/logo-mexplica.png" alt="" class="hero-logo-img">
+                </div>
+
+                <h1 class="hero-title" id="greeting">Bom dia! Qual seria sua dúvida de hoje?</h1>
+
+                <!-- Search box -->
+                <div class="search-box">
+                    <div class="search-input-wrap">
+                        <img src="icons/lupa.png" alt="buscar" class="search-icon-img">
+                        <input type="text" class="search-input" placeholder="Pesquise por qualquer dúvida que tiver"
+                            aria-label="Campo de pesquisa" id="searchInput">
+                        <button class="search-voice-btn" aria-label="Pesquisa por voz">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                                <line x1="12" y1="19" x2="12" y2="23"/>
+                                <line x1="8" y1="23" x2="16" y2="23"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="search-options">
+                        <button class="search-opt-btn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <circle cx="8.5" cy="8.5" r="1.5"/>
+                                <polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            Pesquisa por imagem
+                        </button>
+                        <button class="search-opt-btn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+                            </svg>
+                            Filtrar busca
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Contact cards -->
+                <div class="contact-cards">
+                    <button class="contact-card card-phone">
+                        <img src="icons/telefone.png" alt="" class="card-icon-img" aria-hidden="true">
+                        <div class="card-text">
+                            <strong>Ligar para colaborador</strong>
+                            <p>Entre em contato por telefone com um de nossos colaboradores.</p>
+                        </div>
+                    </button>
+                    <button class="contact-card card-chat">
+                        <img src="icons/chat.png" alt="" class="card-icon-img" aria-hidden="true">
+                        <div class="card-text">
+                            <strong>Chat com colaborador</strong>
+                            <p>Entre em contato por mensagem com um de nossos colaboradores.</p>
+                        </div>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ MAIS BUSCADOS -->
+        <section class="buscados-section">
+            <div class="buscados-inner">
+
+                <div class="buscados-header">
+                    <img src="icons/lupa.png" alt="Buscar" class="buscados-icon">
+                    <h2 class="buscados-title">Veja os itens mais buscados pelos usuários abaixo:</h2>
+                    <p class="buscados-subtitle">Abaixo listamos os resultados das buscas mais comuns que nossos usuários fazem por dia.</p>
+                </div>
+
+                <div class="buscados-legend">
+                    <div class="buscados-legend-item">
+                        <img src="icons/vermelho.png" class="buscados-dot-img" alt="">
+                        <span>Resultados <strong class="txt-red">VERMELHOS</strong> são sobre segurança e usabilidade.</span>
+                    </div>
+                    <div class="buscados-legend-item">
+                        <img src="icons/verde.png" class="buscados-dot-img" alt="">
+                        <span>Resultados <strong class="txt-green">VERDES</strong> são sobre comunicação e interação.</span>
+                    </div>
+                    <div class="buscados-legend-item">
+                        <img src="icons/azul.png" class="buscados-dot-img" alt="">
+                        <span>Resultados <strong class="txt-blue">AZUIS</strong> são sobre sistemas e acessibilidade.</span>
+                    </div>
+                </div>
+
+                <div class="buscados-actions">
+                    <button class="buscados-filter-btn">FILTRAR</button>
+                    <button class="buscados-view-btn">VISUALIZAÇÃO POR QUADROS</button>
+                </div>
+
+                <div class="buscados-grid">
+                    <div class="buscados-card">
+                        <img src="icons/verde.png" class="buscados-card-dot" alt="">
+                        <h3 class="buscados-card-title">Como usar o WhatsApp corretamente?</h3>
+                        <p class="buscados-card-text">Entre em contato por mensagem com um de nossos colaboradores.</p>
+                    </div>
+                    <div class="buscados-card">
+                        <img src="icons/vermelho.png" class="buscados-card-dot" alt="">
+                        <h3 class="buscados-card-title">Como saber quando um site é seguro para usar?</h3>
+                        <p class="buscados-card-text">Entre em contato por telefone com um de nossos colaboradores.</p>
+                    </div>
+                    <div class="buscados-card">
+                        <img src="icons/azul.png" class="buscados-card-dot" alt="">
+                        <h3 class="buscados-card-title">Como aumentar as letras do celular?</h3>
+                        <p class="buscados-card-text">Entre em contato por telefone com um de nossos colaboradores.</p>
+                    </div>
+                    <div class="buscados-card">
+                        <img src="icons/verde.png" class="buscados-card-dot" alt="">
+                        <h3 class="buscados-card-title">Como encontrar meus amigos no Facebook?</h3>
+                        <p class="buscados-card-text">Entre em contato por mensagem com um de nossos colaboradores.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════ FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="icons/logo-completa.png" alt="MEXPLICA" class="footer-logo-icon">
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>CONTATO</h4>
+                    <ul>
+                        <li><a href="#">SUPORTE</a></li>
+                        <li><a href="#">POLÍTICA DE PRIVACIDADE</a></li>
+                        <li><a href="#">TERMO DE USO</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DÚVIDAS FREQUENTES</h4>
+                    <ul>
+                        <li><a href="#">CARREIRAS</a></li>
+                        <li><a href="#">TERMOS DE SERVIÇO</a></li>
+                        <li><a href="#">FEEDBACK</a></li>
+                        <li><a href="#">REDE SOCIAL</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ATENDIMENTO</h4>
+                    <ul>
+                        <li><a href="#">APOIO TÉCNICO</a></li>
+                        <li><a href="#">SEGURANÇA</a></li>
+                        <li><a href="#">EVENTOS</a></li>
+                        <li><a href="#">NEWSLETTER</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <span>© MEXPLICA 2026. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEXPLICA - Minha Conta</title>
+    <script src="javascript/theme-init.js"></script>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="icons/favicon.ico" type="image/x-icon">
+</head>
+
+<body class="auth-page">
+
+    <!-- ═══════════════════════════════════════ HEADER -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo">
+                <img src="icons/logo-mexplica.png" alt="MEXPLICA" class="logo-icon">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro.html">Colabore</a></li>
+                <li><a href="#">Comunidade</a></li>
+                <li><a href="#">Sobre</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="acc-btn acc-purple" id="toggleFontSize">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><text x="1" y="18" font-size="16" fill="#ffffff" font-family="sans-serif" font-weight="900">Aa</text></svg>
+                        AUMENTAR TEXTO
+                    </button>
+                <button id="toggleAccessibility" class="acc-icon-btn acc-icon-blue" title="Tema" aria-label="Alterar tema">
+                    <img src="icons/brilho.png" alt="Tema">
+                </button>
+
+                <a href="conta.html" class="btn-acessar">Minha conta</a>
+                <div class="avatar-placeholder" id="user-avatar" aria-label="Perfil do usuário">
+                    <img src="icons/idosofoto.png" alt="">
+                </div>
+            </div>
+            <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" id="navToggle">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+        <nav id="navMobile" class="nav-links-mobile" aria-label="Menu mobile">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Colabore</a>
+            <a href="#">Comunidade</a>
+            <a href="#">Sobre</a>
+            <a href="conta.html" class="btn-acessar">Minha conta</a>
+        </nav>
+    </header>
+
+    <main class="conta-main">
+        <section class="conta-section">
+
+            <!-- Bloco do avatar — centralizado livremente -->
+            <div class="conta-avatar-wrap">
+                <img src="icons/idosofoto.png" class="conta-avatar" alt="Foto de perfil">
+            </div>
+
+            <!-- Bloco de identidade: nome + medalha lado a lado, centralizados juntos -->
+            <div class="conta-identity">
+                <div class="conta-username">
+                    <h1>Pedrinho01</h1>
+                    <img src="icons/member.png" class="conta-badge" alt="Membro">
+                </div>
+                <p class="conta-handle">@opedrinho</p>
+            </div>
+
+            <!-- Estrelas: 5 itens, a terceira é o centro visual -->
+            <div class="conta-stars" aria-label="Avaliação: 0 estrelas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+
+            <!-- Stats: 3 colunas iguais, "Avaliações" fica no centro -->
+            <div class="conta-stats">
+                <div class="conta-stat">
+                    <p class="conta-stat-num">0</p>
+                    <p class="conta-stat-label">Respostas</p>
+                </div>
+                <div class="conta-stat">
+                    <p class="conta-stat-num">0</p>
+                    <p class="conta-stat-label">Avaliações</p>
+                </div>
+                <div class="conta-stat">
+                    <p class="conta-stat-num">0°</p>
+                    <p class="conta-stat-label">Ranking</p>
+                </div>
+            </div>
+
+            <div class="conta-empty">
+                <img src="icons/ninho.png" alt="" class="conta-empty-img">
+                <p class="conta-empty-text">Seu perfil ainda está vazio. Faça uma publicação para ver suas aparições e respostas.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ═══════════════════════════════════════ FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="icons/logo-completa.png" alt="MEXPLICA" class="footer-logo-icon">
+            </div>
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h4>CONTATO</h4>
+                    <ul>
+                        <li><a href="#">SUPORTE</a></li>
+                        <li><a href="#">POLÍTICA DE PRIVACIDADE</a></li>
+                        <li><a href="#">TERMO DE USO</a></li>
+                        <li><a href="#">BLOG</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>DÚVIDAS FREQUENTES</h4>
+                    <ul>
+                        <li><a href="#">CARREIRAS</a></li>
+                        <li><a href="#">TERMOS DE SERVIÇO</a></li>
+                        <li><a href="#">FEEDBACK</a></li>
+                        <li><a href="#">REDE SOCIAL</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ATENDIMENTO</h4>
+                    <ul>
+                        <li><a href="#">APOIO TÉCNICO</a></li>
+                        <li><a href="#">SEGURANÇA</a></li>
+                        <li><a href="#">EVENTOS</a></li>
+                        <li><a href="#">NEWSLETTER</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <span>© MEXPLICA 2026. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
